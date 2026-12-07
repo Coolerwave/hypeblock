@@ -2,6 +2,10 @@
 
 **Spoiler & hype blocker for X, YouTube, Reddit, Google and any site you choose.** Blurs game spoilers, mutes the games you're tired of hearing about, and stops spoiler videos from autoplaying.
 
+![Built with Grok](https://img.shields.io/badge/built%20with-Grok-black)
+
+Built with Grok.
+
 GTA 6 launches on consoles on November 19, 2026, and the PC version doesn't have a date yet. If you're waiting for PC, or just haven't made it to your console, that's months of endings, twists and "who dies" clips landing in your feeds. And if you're simply sick of GTA 6 taking over every timeline, you can mute it completely.
 
 ![HypeBlock: before and after on X](docs/hero.png)
